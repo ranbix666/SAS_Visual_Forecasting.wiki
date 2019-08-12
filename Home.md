@@ -10,6 +10,7 @@ Here you will find various notes and links to resources (papers, codes, ...)
 # Seminars
 
 # Personal notes
+[basic knowledge](https://github.com/BIRAN/SAS_Visual_Forecasting/wiki/Basic-knowledge)
 
 # Datasets
 
