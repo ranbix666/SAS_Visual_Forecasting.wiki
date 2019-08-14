@@ -12,6 +12,8 @@ Here you will find various notes and links to resources (papers, codes, ...)
 # Personal notes
 [basic knowledge](https://github.com/BIRAN/SAS_Visual_Forecasting/wiki/Basic-knowledge)
 
+[To-do List](https://github.com/BIRAN/SAS_Visual_Forecasting/wiki/To-Do-list)
+
 # Datasets
 
 # Ideas
