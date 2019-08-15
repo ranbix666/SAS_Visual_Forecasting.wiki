@@ -1,3 +1,9 @@
+
+# 2018
+## arxiv
+[An Empirical Evaluation of Generic Convolutional and Recurrent Networks
+for Sequence Modeling](https://arxiv.org/pdf/1803.01271.pdf)
+
 # 2016
 ## ICLR
 [MULTI-SCALE CONTEXT AGGREGATION BY DILATED CONVOLUTIONS](http://vladlen.info/papers/dilated-convolutions.pdf)
