@@ -3,6 +3,8 @@
 ## arxiv
 [An Empirical Evaluation of Generic Convolutional and Recurrent Networks
 for Sequence Modeling](https://arxiv.org/pdf/1803.01271.pdf)
+read 2019/??/??
+
 
 # 2016
 ## ICLR
